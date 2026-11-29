@@ -28,6 +28,8 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 | ponytail | Claude'a az kod yazdırır (token tasarrufu) | DietrichGebert/ponytail (MIT) | Her mesajda küçük bir Node.js hook'u çalışır; görev maliyet kaydını `~/.config/ponytail/band/` altına yazar. Webhook varsayılan olarak boş: dışarı veri gitmez. `/ponytail-review` ile değişiklik incelenir |
 | ui-ux-pro-max | Stil, renk paleti, yazı tipi kataloğu | nextlevelbuilder/ui-ux-pro-max-skill (MIT) | 7 skill kurar. Ana skill internete bağlanmaz. `design` skill'indeki logo üretimi paralı API anahtarı ister: anahtar girilmezse kullanılamaz, ücret çıkmaz. `banner-design` canvas-design ile kısmen çakışır |
 
+| claude-code-setup | Projeyi tarayıp otomasyon önerir (salt okunur) | anthropics/claude-plugins-official (resmi) | Geçici: bir kez çalıştır, önerileri denetle, sonra `/plugin uninstall` ile kaldır (her oturuma yük olmasın) |
+
 ## 💻 Mac'e kurulan CLI araçları (depoda değil, kullanıcının bilgisayarında)
 
 | Araç | Görev alanı | Kaynak | Not |
