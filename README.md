@@ -20,3 +20,10 @@ Bu depoyla çalışırken Claude'un kullandığı skill'ler. Her biri eklenmeden
 | `web-design-guidelines` | Arayüzü erişilebilirlik ve tasarım kurallarına göre denetler | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (MIT) |
 | `seo-audit` | Siteyi Google görünürlüğü için denetler | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) |
 | `canvas-design` | Afiş ve görselleri PNG/PDF olarak tasarlar | [anthropics/skills](https://github.com/anthropics/skills) |
+
+## MCP araçları (`.mcp.json`)
+| Araç | Ne yapar | Kaynak |
+|---|---|---|
+| `playwright` | Claude'un gerçek bir tarayıcıda siteyi açıp test etmesini sağlar | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) (sürüm 0.0.85) |
+
+Bu klasörde Claude Code ilk açıldığında Playwright'ı kullanmak için onay ister.
