@@ -32,7 +32,6 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 
 | Araç | Görev alanı | Kaynak | Not |
 |---|---|---|---|
-| rtk | Terminal çıktılarını kısaltır | rtk-ai/rtk (Apache-2.0 + BUSL-1.1) | `brew install rtk` + `rtk init -g`. Global hook: Claude'un her terminal komutunu yeniden yazar. Kaldırmak: `rtk init -g --uninstall` (komutu README'den doğrula) |
 | graphify | Proje haritası (daha az dosya okuma) | Graphify-Labs/graphify, PyPI `graphifyy` (çift y, resmi paket) | `uv tool install graphifyy` + `graphify install`. Kod haritası tamamen yerel; belge/PDF analizi Claude'un modelini kullanır. Küçük projede kazanç az |
 
 ## ⏸️ Sonra bakılacak
@@ -56,6 +55,7 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 | caveman | juliusbrussee/caveman | Cevapları aşırı kısaltır; öğrenme aşamasında zararlı |
 | chrome-devtools-mcp | ChromeDevTools/chrome-devtools-mcp | Kullanıcının açık Chrome'una (Gmail, GitHub oturumları) erişir; Google kullanım istatistiği toplar; Playwright yetiyor |
 | perplexity MCP | perplexityai/modelcontextprotocol | Kullandıkça ödemeli API anahtarı; Claude'un kendi web araması yetiyor |
+| rtk | rtk-ai/rtk | Kullanıcı istemedi. Her terminal komutuna global hook ile girer; bizim işlerde uzun terminal çıktısı yok |
 | firecrawl MCP | firecrawl/firecrawl-mcp-server | Çoğu özellik API anahtarı/kredi ister; tek sayfa okumayı Claude zaten yapıyor. Toplu site taramada tekrar bak |
 
 Değerlendirme kaynakları: "Claude Skill Listesi: Kurman Gereken 13 Ücretsiz Skill" (21 Kasım 2026),
