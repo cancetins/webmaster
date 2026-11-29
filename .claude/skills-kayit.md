@@ -17,6 +17,22 @@ Denetlenen her skill burada. Yeni bir skill gelince önce buraya bak.
 |---|---|---|---|
 | playwright | Gerçek tarayıcıda siteyi açma, tıklama, form, ekran görüntüsü | microsoft/playwright-mcp (Apache-2.0) | Sürüm sabit: `0.0.85`. Güncellerken önce yeni sürümü incele. Chrome DevTools MCP yerine seçildi |
 
+## 🧩 Kurulu plugin'ler (`.claude/settings.json`)
+
+Klasör Claude Code'da açılınca kurulum için onay istenir. Kullanıcı token tasarrufu için tam sürümleri seçti.
+
+| Plugin | Görev alanı | Kaynak | Not |
+|---|---|---|---|
+| ponytail | Claude'a az kod yazdırır (token tasarrufu) | DietrichGebert/ponytail (MIT) | Her mesajda küçük bir Node.js hook'u çalışır; görev maliyet kaydını `~/.config/ponytail/band/` altına yazar. Webhook varsayılan olarak boş: dışarı veri gitmez. `/ponytail-review` ile değişiklik incelenir |
+| ui-ux-pro-max | Stil, renk paleti, yazı tipi kataloğu | nextlevelbuilder/ui-ux-pro-max-skill (MIT) | 7 skill kurar. Ana skill internete bağlanmaz. `design` skill'indeki logo üretimi paralı API anahtarı ister: anahtar girilmezse kullanılamaz, ücret çıkmaz. `banner-design` canvas-design ile kısmen çakışır |
+
+## 💻 Mac'e kurulan CLI araçları (depoda değil, kullanıcının bilgisayarında)
+
+| Araç | Görev alanı | Kaynak | Not |
+|---|---|---|---|
+| rtk | Terminal çıktılarını kısaltır | rtk-ai/rtk (Apache-2.0 + BUSL-1.1) | `brew install rtk` + `rtk init -g`. Global hook: Claude'un her terminal komutunu yeniden yazar. Kaldırmak: `rtk init -g --uninstall` (komutu README'den doğrula) |
+| graphify | Proje haritası (daha az dosya okuma) | Graphify-Labs/graphify, PyPI `graphifyy` (çift y, resmi paket) | `uv tool install graphifyy` + `graphify install`. Kod haritası tamamen yerel; belge/PDF analizi Claude'un modelini kullanır. Küçük projede kazanç az |
+
 ## ⏸️ Sonra bakılacak
 
 | Skill | Kaynak | Neden bekliyor |
@@ -41,4 +57,5 @@ Denetlenen her skill burada. Yeni bir skill gelince önce buraya bak.
 | firecrawl MCP | firecrawl/firecrawl-mcp-server | Çoğu özellik API anahtarı/kredi ister; tek sayfa okumayı Claude zaten yapıyor. Toplu site taramada tekrar bak |
 
 Değerlendirme kaynakları: "Claude Skill Listesi: Kurman Gereken 13 Ücretsiz Skill" (21 Kasım 2026),
-"Claude Code MCP araçları: Kod bilmeden kurulum" (22 Kasım 2026) — blog yazıları.
+"Claude Code MCP araçları: Kod bilmeden kurulum" (22 Kasım 2026),
+"Claude Code token tasarrufu için 4 ücretsiz araç" (27 Kasım 2026) — blog yazıları.
