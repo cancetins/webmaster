@@ -56,6 +56,7 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 | chrome-devtools-mcp | ChromeDevTools/chrome-devtools-mcp | Kullanıcının açık Chrome'una (Gmail, GitHub oturumları) erişir; Google kullanım istatistiği toplar; Playwright yetiyor |
 | perplexity MCP | perplexityai/modelcontextprotocol | Kullandıkça ödemeli API anahtarı; Claude'un kendi web araması yetiyor |
 | rtk | rtk-ai/rtk | Kullanıcı istemedi. Her terminal komutuna global hook ile girer; bizim işlerde uzun terminal çıktısı yok |
+| omniroute | diegosouzapw/OmniRoute | Claude Code trafiğinin tamamını yerel bir proxy üzerinden yüzlerce 3. taraf sağlayıcıya yönlendirir: kod/sohbet bilinmeyen firmalara gider, çok sayıda hesap/anahtar ister, bazı sağlayıcılar ToS riski taşır, RTK+Caveman (reddedilenler) içerir. Token tasarrufu için Claude Code'un kendi /model, /effort, /clear, /compact ayarları kullanılacak |
 | firecrawl MCP | firecrawl/firecrawl-mcp-server | Çoğu özellik API anahtarı/kredi ister; tek sayfa okumayı Claude zaten yapıyor. Toplu site taramada tekrar bak |
 
 Değerlendirme kaynakları: "Claude Skill Listesi: Kurman Gereken 13 Ücretsiz Skill" (21 Kasım 2026),
