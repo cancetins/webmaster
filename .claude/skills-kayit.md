@@ -35,6 +35,12 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 | Araç | Görev alanı | Kaynak | Not |
 |---|---|---|---|
 
+## ⚠️ Kullanıcı kararıyla, kısıtlı kullanım
+
+| Araç | Kaynak | Kurallar |
+|---|---|---|
+| omniroute | diegosouzapw/OmniRoute (MIT, `npm i -g omniroute`) | Claude önermedi; kullanıcı limit dolunca ücretsiz devam etmek için seçti. Sadece Claude limiti bitince `omniroute launch` ile aç, normal işler düz `claude` ile. Claude aboneliği / Kiro gibi 'tos: avoid' sağlayıcılar BAĞLANMAZ. Gizli bilgi, şifre, müşteri kodu bu yoldan gönderilmez. Kaldırma: `npm uninstall -g omniroute` |
+
 ## ⏸️ Sonra bakılacak
 
 | Skill | Kaynak | Neden bekliyor |
@@ -61,7 +67,6 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 | perplexity MCP | perplexityai/modelcontextprotocol | Kullandıkça ödemeli API anahtarı; Claude'un kendi web araması yetiyor |
 | rtk | rtk-ai/rtk | Kullanıcı istemedi. Her terminal komutuna global hook ile girer; bizim işlerde uzun terminal çıktısı yok |
 | headroom | chopratejas/headroom (PyPI headroom-ai) | Tüm trafiği yerel proxy'den geçirir, her seferinde 'headroom wrap claude' ile açmak gerekir, büyük Python/model indirir. Kazancı uzun log/JSON çıktılarında; bizim işlerde yok (RTK ile aynı kategori) |
-| omniroute | diegosouzapw/OmniRoute | (2. kez geldi, burakozerweb PDF'i; 'Kiro ücretsiz Claude' önerisi OmniRoute'un kendi belgesinde 'tos: avoid' işaretli) Claude Code trafiğinin tamamını yerel bir proxy üzerinden yüzlerce 3. taraf sağlayıcıya yönlendirir: kod/sohbet bilinmeyen firmalara gider, çok sayıda hesap/anahtar ister, bazı sağlayıcılar ToS riski taşır, RTK+Caveman (reddedilenler) içerir. Token tasarrufu için Claude Code'un kendi /model, /effort, /clear, /compact ayarları kullanılacak |
 | firecrawl MCP | firecrawl/firecrawl-mcp-server | Çoğu özellik API anahtarı/kredi ister; tek sayfa okumayı Claude zaten yapıyor. Toplu site taramada tekrar bak |
 
 Değerlendirme kaynakları: "Claude Skill Listesi: Kurman Gereken 13 Ücretsiz Skill" (21 Kasım 2026),
