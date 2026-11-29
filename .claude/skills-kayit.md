@@ -37,6 +37,8 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 
 | Skill | Kaynak | Neden bekliyor |
 |---|---|---|
+| claude-mem | thedotmack/claude-mem | Kalıcı hafıza; ama her araç kullanımında hook + arka plan servisi çalışır, özet çıkarmak ve her oturuma bağlam eklemek ek token harcar. Küçük projede CLAUDE.md + kayıt dosyası yetiyor. Çok oturumlu büyük projede tekrar bak |
+| task-observer | rebelytics/one-skill-to-rule-them-all (CC BY 4.0) | Her oturumda CLAUDE.md'den yüklenir ve gözlem kaydeder (sürekli token). Kendi rehberi bile 'küçük kurulumda fazla' diyor. Skill kütüphanesi büyüyünce bak |
 | graphify | Graphify-Labs/graphify (PyPI `graphifyy`) | Kuruldu, sonra kaldırıldı: genel ~/.claude/CLAUDE.md ile her oturuma yük ekliyor, .md belgelerini işlerken pahalı (~$2.6 ilk çalıştırma). Proje büyüyünce (onlarca kod dosyası) tekrar kur |
 | hyperframes (skill + CLI) | heygen-com/hyperframes (Apache-2.0) | Video/reel animasyonu; Node 22 + FFmpeg ister. Video işi başlayınca |
 | content-strategy | coreyhaines31/marketingskills | İyi ama SaaS odaklı; iş fikri netleşince |
@@ -56,7 +58,8 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 | chrome-devtools-mcp | ChromeDevTools/chrome-devtools-mcp | Kullanıcının açık Chrome'una (Gmail, GitHub oturumları) erişir; Google kullanım istatistiği toplar; Playwright yetiyor |
 | perplexity MCP | perplexityai/modelcontextprotocol | Kullandıkça ödemeli API anahtarı; Claude'un kendi web araması yetiyor |
 | rtk | rtk-ai/rtk | Kullanıcı istemedi. Her terminal komutuna global hook ile girer; bizim işlerde uzun terminal çıktısı yok |
-| omniroute | diegosouzapw/OmniRoute | Claude Code trafiğinin tamamını yerel bir proxy üzerinden yüzlerce 3. taraf sağlayıcıya yönlendirir: kod/sohbet bilinmeyen firmalara gider, çok sayıda hesap/anahtar ister, bazı sağlayıcılar ToS riski taşır, RTK+Caveman (reddedilenler) içerir. Token tasarrufu için Claude Code'un kendi /model, /effort, /clear, /compact ayarları kullanılacak |
+| headroom | chopratejas/headroom (PyPI headroom-ai) | Tüm trafiği yerel proxy'den geçirir, her seferinde 'headroom wrap claude' ile açmak gerekir, büyük Python/model indirir. Kazancı uzun log/JSON çıktılarında; bizim işlerde yok (RTK ile aynı kategori) |
+| omniroute | diegosouzapw/OmniRoute | (2. kez geldi, burakozerweb PDF'i; 'Kiro ücretsiz Claude' önerisi OmniRoute'un kendi belgesinde 'tos: avoid' işaretli) Claude Code trafiğinin tamamını yerel bir proxy üzerinden yüzlerce 3. taraf sağlayıcıya yönlendirir: kod/sohbet bilinmeyen firmalara gider, çok sayıda hesap/anahtar ister, bazı sağlayıcılar ToS riski taşır, RTK+Caveman (reddedilenler) içerir. Token tasarrufu için Claude Code'un kendi /model, /effort, /clear, /compact ayarları kullanılacak |
 | firecrawl MCP | firecrawl/firecrawl-mcp-server | Çoğu özellik API anahtarı/kredi ister; tek sayfa okumayı Claude zaten yapıyor. Toplu site taramada tekrar bak |
 
 Değerlendirme kaynakları: "Claude Skill Listesi: Kurman Gereken 13 Ücretsiz Skill" (21 Kasım 2026),
