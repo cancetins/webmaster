@@ -1,15 +1,13 @@
-# Portfolyo
+# webmaster — ana çalışma alanı
 
-Kişisel portfolyo sitesi. Sade HTML, CSS ve JavaScript ile yapıldı; ek kurulum gerekmez.
+Tüm kişisel ve müşteri işleri burada; Claude Code her zaman bu klasörde açılır,
+böylece skill'ler ve kurallar her işte geçerli olur. Depo gizli (private) tutulur.
 
-## Dosyalar
-- `index.html` — sayfanın içeriği (yazıları buradan değiştirin)
-- `style.css` — görünüm ve renkler (renkler en üstte)
-- `script.js` — menü ve animasyonlar
-
-## Yayınlama (GitHub Pages)
-Depo sayfasında **Settings → Pages → Branch: main → Save**.
-Birkaç dakika sonra site `https://cancetins.github.io/webmaster/` adresinde açılır.
+## Klasör düzeni
+- `musteriler/<musteri-adi>/` — müşteri işleri
+- `kisisel/<is-adi>/` — kişisel işler
+- `portfolyo/` — portfolyo sitesi (yayın için ayrı, herkese açık `portfolyo` deposuna taşınacak)
+- `.claude/` — skill'ler ve `skills-kayit.md`; `CLAUDE.md` — kurallar
 
 ## Claude skill'leri (`.claude/skills/`)
 Bu depoyla çalışırken Claude'un kullandığı skill'ler. Her biri eklenmeden önce incelendi.

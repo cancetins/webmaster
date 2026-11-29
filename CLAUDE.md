@@ -3,6 +3,11 @@
 Kullanıcı Türkçe konuşur ve yazılıma yeni başlıyor. Cevapları Türkçe, sade ve adım adım ver.
 Şifre, token veya API anahtarını asla sohbete yazmasını isteme.
 
+# Klasör düzeni
+- Bu depo ana çalışma alanı ve gizli. Müşteri işleri `musteriler/<ad>/`, kişisel işler `kisisel/<ad>/` altında.
+- Yeni iş gelince önce doğru klasörü aç; dosyaları kök dizine koyma.
+- Herkese açık yayınlanacak siteler ayrı public depoda tutulur.
+
 # Öncelik: token tasarrufu
 - Kısa ve öz çalış. Gereksiz dosya okuma, gereksiz deneme, merak için ek analiz yapma.
 - Pahalı işlerden (uzun tarama, büyük dosya, çok adımlı tarayıcı işi) önce kullanıcıya söyle.
