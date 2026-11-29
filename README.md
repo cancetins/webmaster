@@ -31,4 +31,3 @@ Bu klasörde Claude Code ilk açıldığında Playwright'ı kullanmak için onay
 ## Bilgisayara kurulan eklentiler (depoda değil)
 Token tasarrufu için onaylandı; kurulum adımları ve notlar `.claude/skills-kayit.md` dosyasında.
 - Plugin: [Ponytail](https://github.com/DietrichGebert/ponytail), [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-- Terminal aracı: [Graphify](https://github.com/Graphify-Labs/graphify)

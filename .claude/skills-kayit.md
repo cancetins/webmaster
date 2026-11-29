@@ -32,12 +32,12 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 
 | Araç | Görev alanı | Kaynak | Not |
 |---|---|---|---|
-| graphify | Proje haritası (daha az dosya okuma) | Graphify-Labs/graphify, PyPI `graphifyy` (çift y, resmi paket) | `uv tool install graphifyy` + `graphify install`. Kod haritası yerel; ama .md/belge dosyalarını Claude'un modeliyle işler ve token harcar (ilk çalıştırmada ~10 dk). Çıktı `graphify-out/` (gitignore'da). Küçük projede kazanç az; büyük projede `--update` ile kullan |
 
 ## ⏸️ Sonra bakılacak
 
 | Skill | Kaynak | Neden bekliyor |
 |---|---|---|
+| graphify | Graphify-Labs/graphify (PyPI `graphifyy`) | Kuruldu, sonra kaldırıldı: genel ~/.claude/CLAUDE.md ile her oturuma yük ekliyor, .md belgelerini işlerken pahalı (~$2.6 ilk çalıştırma). Proje büyüyünce (onlarca kod dosyası) tekrar kur |
 | hyperframes (skill + CLI) | heygen-com/hyperframes (Apache-2.0) | Video/reel animasyonu; Node 22 + FFmpeg ister. Video işi başlayınca |
 | content-strategy | coreyhaines31/marketingskills | İyi ama SaaS odaklı; iş fikri netleşince |
 | pricing | coreyhaines31/marketingskills | Aynı sebep |
