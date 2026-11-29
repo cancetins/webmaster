@@ -27,3 +27,8 @@ Bu depoyla çalışırken Claude'un kullandığı skill'ler. Her biri eklenmeden
 | `playwright` | Claude'un gerçek bir tarayıcıda siteyi açıp test etmesini sağlar | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) (sürüm 0.0.85) |
 
 Bu klasörde Claude Code ilk açıldığında Playwright'ı kullanmak için onay ister.
+
+## Bilgisayara kurulan eklentiler (depoda değil)
+Token tasarrufu için onaylandı; kurulum adımları ve notlar `.claude/skills-kayit.md` dosyasında.
+- Plugin: [Ponytail](https://github.com/DietrichGebert/ponytail), [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- Terminal aracı: [RTK](https://github.com/rtk-ai/rtk), [Graphify](https://github.com/Graphify-Labs/graphify)

@@ -17,9 +17,11 @@ Denetlenen her skill burada. Yeni bir skill gelince önce buraya bak.
 |---|---|---|---|
 | playwright | Gerçek tarayıcıda siteyi açma, tıklama, form, ekran görüntüsü | microsoft/playwright-mcp (Apache-2.0) | Sürüm sabit: `0.0.85`. Güncellerken önce yeni sürümü incele. Chrome DevTools MCP yerine seçildi |
 
-## 🧩 Kurulu plugin'ler (`.claude/settings.json`)
+## 🧩 Onaylanan plugin'ler (kullanıcı Mac'te `/plugin` ile kurar)
 
-Klasör Claude Code'da açılınca kurulum için onay istenir. Kullanıcı token tasarrufu için tam sürümleri seçti.
+Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude Code içinde şu komutlarla kurulur:
+`/plugin marketplace add DietrichGebert/ponytail` → `/plugin install ponytail@ponytail`
+`/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill` → `/plugin install ui-ux-pro-max@ui-ux-pro-max-skill`
 
 | Plugin | Görev alanı | Kaynak | Not |
 |---|---|---|---|
