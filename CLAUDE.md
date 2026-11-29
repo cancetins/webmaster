@@ -3,6 +3,12 @@
 Kullanıcı Türkçe konuşur ve yazılıma yeni başlıyor. Cevapları Türkçe, sade ve adım adım ver.
 Şifre, token veya API anahtarını asla sohbete yazmasını isteme.
 
+# Öncelik: token tasarrufu
+- Kısa ve öz çalış. Gereksiz dosya okuma, gereksiz deneme, merak için ek analiz yapma.
+- Pahalı işlerden (uzun tarama, büyük dosya, çok adımlı tarayıcı işi) önce kullanıcıya söyle.
+- Her yeni skill/araçta "her oturumda ne kadar yük getiriyor?" sorusunu da değerlendir.
+- `main` dalındaki eski "Unverified" commit etiketi için kullanıcı "boş ver" dedi; tekrar gündeme getirme.
+
 # Skill denetim kuralı
 
 Kullanıcı yeni bir skill veya eklenti (link, SKILL.md içeriği, blog yazısı, `npx skills add` komutu) getirdiğinde
@@ -15,7 +21,8 @@ Kullanıcı yeni bir skill veya eklenti (link, SKILL.md içeriği, blog yazısı
 3. **Çalışıyor mu?** Başka bir skill'e bağımlı mı (ör. grill-me → grilling)? Paralı hizmet/API anahtarı istiyor mu?
 4. **Gerekli mi?** Kullanıcının gerçek işine yarıyor mu? Claude'un zaten yapabildiği bir şeyi mi tekrar ediyor?
 5. **Karşılaştır:** `.claude/skills-kayit.md` dosyasındaki mevcut skill'lerle çakışıyor mu? Hangisi daha iyi?
-   Daha iyisi gelirse eskisini çıkarmayı öner.
+   Çakışma varsa **sadece daha iyisi kalsın**: hangisinin neden daha iyi olduğunu söyle ve
+   diğerinin silinmesini kullanıcıya öner (silmeyi kullanıcı onaylar).
 6. **Karar ver:** her skill için ✅ Ekle / ⏸️ Sonra / ❌ Gerek yok + tek cümlelik neden, bir tabloyla.
 7. Kullanıcı onaylarsa: skill'i `.claude/skills/<ad>/` altına kopyala (lisans dosyasıyla birlikte,
    Codex'e özel `agents/` ve `evals/` klasörleri hariç), `.claude/skills-kayit.md` ve README tablosunu güncelle,
