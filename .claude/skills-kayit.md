@@ -67,6 +67,12 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 | perplexity MCP | perplexityai/modelcontextprotocol | Kullandıkça ödemeli API anahtarı; Claude'un kendi web araması yetiyor |
 | rtk | rtk-ai/rtk | Kullanıcı istemedi. Her terminal komutuna global hook ile girer; bizim işlerde uzun terminal çıktısı yok |
 | headroom | chopratejas/headroom (PyPI headroom-ai) | Tüm trafiği yerel proxy'den geçirir, her seferinde 'headroom wrap claude' ile açmak gerekir, büyük Python/model indirir. Kazancı uzun log/JSON çıktılarında; bizim işlerde yok (RTK ile aynı kategori) |
+| frontend-design (eski Mac yedeği) | Anthropic | ui-ux-pro-max + web-design-guidelines ile çakışıyor; tasarım için bunlar yeterli |
+| react-best-practices (eski Mac yedeği) | Vercel | Projemiz React değil; ayrıca internetten kural indiren script içeriyor |
+| senior-frontend (eski Mac yedeği) | bilinmiyor | 3 Python script'i, genel frontend tavsiyesi; mevcut tasarım skill'leriyle çakışıyor |
+| roier-seo (eski Mac yedeği) | bilinmiyor | İçinde hazır node_modules (denetlenemeyen kod); seo-audit ile çakışıyor |
+| socialfrog-seo-aeo (eski Mac yedeği) | bilinmiyor | Paralı API anahtarları istiyor; seo-audit ile çakışıyor |
+| graphify / genel-CLAUDE.md (eski Mac yedeği) | — | Graphify kaldırıldığı için geri yüklenmedi |
 | firecrawl MCP | firecrawl/firecrawl-mcp-server | Çoğu özellik API anahtarı/kredi ister; tek sayfa okumayı Claude zaten yapıyor. Toplu site taramada tekrar bak |
 
 Değerlendirme kaynakları: "Claude Skill Listesi: Kurman Gereken 13 Ücretsiz Skill" (21 Kasım 2026),
