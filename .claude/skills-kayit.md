@@ -32,7 +32,7 @@ Kullanıcı token tasarrufu için tam sürümleri seçti. Depoda değil, Claude 
 
 | Araç | Görev alanı | Kaynak | Not |
 |---|---|---|---|
-| graphify | Proje haritası (daha az dosya okuma) | Graphify-Labs/graphify, PyPI `graphifyy` (çift y, resmi paket) | `uv tool install graphifyy` + `graphify install`. Kod haritası tamamen yerel; belge/PDF analizi Claude'un modelini kullanır. Küçük projede kazanç az |
+| graphify | Proje haritası (daha az dosya okuma) | Graphify-Labs/graphify, PyPI `graphifyy` (çift y, resmi paket) | `uv tool install graphifyy` + `graphify install`. Kod haritası yerel; ama .md/belge dosyalarını Claude'un modeliyle işler ve token harcar (ilk çalıştırmada ~10 dk). Çıktı `graphify-out/` (gitignore'da). Küçük projede kazanç az; büyük projede `--update` ile kullan |
 
 ## ⏸️ Sonra bakılacak
 
